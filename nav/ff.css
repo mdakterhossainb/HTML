@@ -1,0 +1,14 @@
+nav ul li {
+    background-color: darkcyan;
+    height: 50px;
+    width: 200px;
+    float: left;
+    list-style: none;
+    text-align: center;
+    font-size: 2rem;
+    border: 1px solid #fff;
+}
+a {
+    color: aliceblue;
+    text-decoration: none;
+}

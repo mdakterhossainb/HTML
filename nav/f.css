@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.logo {
+    padding-top: 11px;
+}
+.navbar {
+    padding: 0 50px;
+    color: aliceblue;
+    background-color: darkcyan;
+    display: flex;
+    justify-content: space-between;
+}
+.navbar > ul {
+    display: flex;
+}
+.navbar > ul > li {
+    padding: 15px 20px;
+    list-style-type: none;
+    border-right: 1px solid #fff;
+}
+.navbar > ul > li > a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.navbar > ul > li:first-child {
+    border-left: 1px solid #fff;
+    padding: 15px 20px;
+    margin-left: -5px;
+}
+.navbar > ul > li:hover {
+    background-color: darkblue;
+    transition: 2s;
+}
+.dropdown {
+    position: absolute;
+    margin-top: 15px;
+    opacity: 0;
+    transition: 2s;
+    visibility: hidden;
+}
+.dropdown > li {
+    list-style-type: none;
+    background-color: darkcyan;
+    padding: 15px 20px;
+    border: 1px solid #fff;
+    width: 140px;
+}
+.dropdown > li > a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.dropdown > li:hover {
+    background-color: darkblue;
+}
+.navbar > ul > li:hover > .dropdown {
+    opacity: 1;
+    visibility: visible;
+}

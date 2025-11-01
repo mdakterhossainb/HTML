@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.container ul {
+    list-style-type: none;
+}
+.container ul li {
+    float: left;
+    background-color: darkblue;
+    width: 150px;
+    border: 1px solid white;
+    height: 3rem;
+    text-align: center;
+    position: relative;
+    line-height: 3rem;
+}
+
+.container ul li:hover {
+    background-color: darkcyan;
+}
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.container ul ul {
+    display: none;
+}
+.container ul li:hover > ul {
+    display: block;
+}
+.container ul ul ul {
+    margin-left: 152px;
+    margin-top: -48px;
+}

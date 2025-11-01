@@ -1,0 +1,94 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+  }
+  
+  /* Header and navigation styling */
+  header {
+    background-color: #333;
+    padding: 10px 0;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    text-align: center;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 20px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+  }
+  
+  /* Section styling */
+  section {
+    padding: 60px 20px;
+  }
+  
+  .container {
+    width: 80%;
+    margin: 0 auto;
+  }
+  
+  /* Home section */
+  #home {
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+  }
+  
+  /* About section */
+  #about {
+    background-color: #ecf0f1;
+    color: #333;
+  }
+  
+  /* Services section */
+  #services {
+    background-color: #2ecc71;
+    color: white;
+    text-align: center;
+  }
+  
+  #services ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  #services ul li {
+    font-size: 18px;
+  }
+  
+  /* Contact section */
+  #contact {
+    background-color: #e74c3c;
+    color: white;
+    text-align: center;
+  }
+  
+  /* Footer styling */
+  footer {
+    background-color: #34495e;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  footer a {
+    color: #ecf0f1;
+    text-decoration: none;
+  }
+  

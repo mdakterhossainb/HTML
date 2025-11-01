@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .z1 {
+                background-color: darkblue;
+                width: 222px;
+                height: 222px;
+                top: 44px;
+                left: 55px;
+                position: relative;
+                z-index: 2;
+            }
+            .z2 {
+                background-color: rgb(4, 81, 59);
+                width: 222px;
+                height: 222px;
+                z-index: 11;
+                position: absolute;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="position">
+            <div class="z1">
+                <h1>z-index 1</h1>
+            </div>
+            <div class="z2">
+                <h1>z-index 2</h1>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,42 @@
+.navbar {
+    background-color: darkcyan;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 11px;
+}
+a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 1.4rem;
+    padding: 11px;
+}
+ul {
+    list-style: none;
+}
+.nav {
+    display: flex;
+    gap: 4px;
+}
+
+.drowdown_menu1 {
+    position: relative;
+}
+.nav .drowdown1,
+.drowdown1 {
+    display: none;
+}
+.nav:hover .drowdow1 {
+    position: absolute;
+    top: 20px;
+    background: red;
+    width: 200px;
+    display: block;
+}
+.nav:hover .drowdown:hover .drowdown1 {
+    display: none;
+}
+
+.nav:hover .drowdown:hover .drowdown_menu2:hover .drowdown1 {
+    display: block;
+}

@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.Logo h2 {
+    margin-left: 50px;
+    color: aliceblue;
+}
+.navbar {
+    background-image: linear-gradient(rgb(29, 97, 97), rgb(3, 44, 44));
+    background-color: teal;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar > ul {
+    display: flex;
+    margin-right: 50px;
+}
+.navbar > ul > li {
+    list-style: none;
+    box-shadow: 10px 10px 8px rgb(65, 51, 75);
+    padding: 15px 0px;
+}
+
+.navbar > ul > li > a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 15px 20px;
+    transition: 2s;
+    color: aliceblue;
+    border-right: 1px solid rgb(255, 255, 255);
+}
+.navbar > ul > li:hover > a {
+    background-color: darkblue;
+}
+
+.navbar > ul > li:first-child > a {
+    border-left: 1px solid rgb(255, 255, 255);
+    padding: 20px;
+    margin-left: -22px;
+}
+/* dropdown menu code starts here  */
+.dropdown {
+    background-color: darkcyan;
+    margin-top: 15px;
+    text-align: center;
+    width: 150px;
+    position: absolute;
+    opacity: 0;
+    transition: 2s;
+    visibility: hidden;
+    transform: scaleY(0);
+    transform-origin: top;
+    box-shadow: 10px 10px 8px rebeccapurple;
+}
+.dropdown > li {
+    box-shadow: 10px 10px 8px rebeccapurple;
+    list-style: none;
+    padding: 15px 0;
+    border: 1px solid #fff;
+}
+.dropdown > li:hover {
+    background-color: darkblue;
+    color: aliceblue;
+}
+.dropdown > li > a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.navbar > ul > li:hover > .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: scaleY(1);
+}

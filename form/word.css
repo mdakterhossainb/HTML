@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.container {
+    background-color: gray;
+    padding: 11px;
+    width: 60%;
+    border-radius: 7px;
+}
+.container-2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+.container-2 .inputbox {
+    width: calc(100% / 2 -20px);
+    margin: 10px;
+}
+.container-2 .inputbox input {
+    height: 44px;
+    width: 100%;
+}

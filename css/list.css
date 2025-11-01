@@ -1,0 +1,41 @@
+.navbar {
+    max-width: 1000px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    margin: 0 auto;
+    padding: 11px;
+    border-radius: 11px;
+    box-shadow: 5px 8px 11px gray, -6px -4px 11px gray;
+}
+.navbar a {
+    color: rgb(2, 21, 37);
+    padding: 11px 22px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.container {
+    display: inline;
+    position: relative;
+}
+.content {
+    position: absolute;
+    right: 0;
+    top: 25px;
+    min-width: 110px;
+    text-align: left;
+    display: none;
+
+    box-shadow: 5px 8px 11px gray, -6px 0 11px gray;
+}
+.content a {
+    display: block;
+    background-color: rgb(255, 255, 255);
+}
+.container:hover .content {
+    display: block;
+}
+.content a:hover {
+    background-color: aqua;
+    color: #000;
+}
